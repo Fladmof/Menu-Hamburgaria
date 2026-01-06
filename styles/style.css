@@ -1,0 +1,170 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    width: 100vw;
+    height: 100vh;
+    overflow-x: hidden;
+}
+/*Trabalhando com hearder*/
+header {
+    background-image: url(../assets/bg.png);
+    color: white;
+    height: 456px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#companyInformation {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 50px;
+}
+#burgerMainImage {
+    border-radius: 50%;
+    width: 185px;
+}
+
+#descritionCompany {
+    gap: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+h1 {
+    font-family: inter;
+    text-align: center;
+    font-size: 28px;
+}
+
+.aberto {
+    background-color: #54CC0A;
+    color: white
+}
+.fechado {
+    background-color: #FF3131;
+    color: white;
+}
+#horario {
+    padding: 8px 16px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    border-radius: 10px;
+}
+h2 {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 34px;
+    font-family: Reboto;
+    font-weight: bold;
+}
+/*Conteúdo da Main*/
+/*Estelizando os produtos*/
+.produtos {
+    display: flex;
+    padding: 30px 70px;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width: 100%;
+}
+.card {
+    display: flex;
+    max-width: 580px;
+    gap: 20px;
+    margin-bottom: 36px;
+    margin-left: 10px;
+}
+.cardInformation {
+    
+}
+h3 {
+    margin-bottom: 7px;
+}
+.cardDescrition {
+    margin-bottom: 13px;
+}
+.cardImage {
+    width: 144px;
+    height: 144px;
+}
+.cartIcon {
+    width: 45px;
+    height: 25px;
+}
+.cardPrice {
+    font-weight: bolder;
+}
+.cardPriceDelete {
+    display: flex;
+    justify-content: space-between;
+    margin-right: 60px;
+    width: 100%;
+}
+button {
+    outline: none;
+    border: none;
+    background: transparent;
+    background-color: black;
+    color: white;
+    margin-left: 30px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+/*Farei tudo desapareccer*/
+#desapeer {
+    background-color: rgba(0, 0, 0, 0.753);
+    height: 100vh;
+    width: 100vw;
+    position: fixed;
+    top: 0;
+    left: 0;
+    display: none;
+    justify-content: center;
+    align-items: center;
+}
+#modal {
+    background-color: white;
+    z-index: 1;
+    border-radius: 5px;
+    padding: 30px;
+    width: 600px;
+}
+h4 {
+    text-align: center;
+}
+@media only screen and (max-width: 900px) {
+    #modal {
+        width: 90%;
+    }
+}
+#btnFooter {
+    background: transparent;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+}
+footer {
+    display: flex;
+    background-color: #FF3131;
+    padding: 10px;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}

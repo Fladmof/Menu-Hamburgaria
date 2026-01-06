@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--Meta Tags OG-->
+    <meta property="og:type" content="website"/>
+    <meta property="og:title" content="DEV BURGUER - O melhor Hamburguer do Cazenga"/>
+    <meta property="og:image" content=""/>
+    <meta property="og:descrition" content="O melhor Hamburguer caseiro"/>
+    <meta property="og:site_name" content="DEVBURGUER">
+
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <title>Menu Barguer</title>
+</head>
+<body>
+    <header>
+        <div id="companyInformation">
+            <img src="assets/burguerM.png" width="100%" id="burgerMainImage">
+            <div id="descritionCompany">
+                <h1>Red Burger</h1>
+                <address>Rua dev sucesso 12, Campo Grande, MS</address>
+                <div id="horario">
+                    Seg à Dom - 18:00 as 22:00
+                </div>
+            </div>
+    </header>
+    <main id="menu">
+        <h2>Conheça o nosso menu</h2>
+        <div class="produtos">
+            <div class="card">
+                <img src="assets/hamb-1.png" class="cardImage">
+                <div class="cardInformation">
+                    <h3>Cheese Burger Smash</h3>
+                    <p class="cardDescrition">Pão levinho de fermentação natural de Trigo, burger 160g, queijo, prato e maionene da casa</p>
+                    <div class="cardPriceDelete">
+                        <p class="cardPrice preco">2500 KZ</p>
+                        <button 
+                        class="btnItem"
+                        data-name="Cheese Burger Smash"
+                        data-price="2500">
+                            <img src="assets/cart.png" class="cartIcon">
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="assets/hamb-2.png" class="cardImage">
+                <div class="cardInformation">
+                    <h3>Cheese Burger Duplo</h3>
+                    <p class="cardDescrition">Pão brioche, carne bovina 180g, queijo, alface, tomate e molho especial, prato e maionene da casa</p>
+                    <div class="cardPriceDelete">
+                        <p class="cardPrice"> 3500 KZ</p>
+                        <button class="btnItem"
+                        data-name="Cheese Burger Dupplo"
+                        data-price="3500">
+                            <img src="assets/cart.png" class="cartIcon">
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="assets/hamb-3.png" class="cardImage">
+                <div class="cardInformation">
+                    <h3>Cheese Burger BBQ</h3>
+                    <p class="cardDescrition">Hambúrguer de carne com molho barbecue caseiro, cebola caramelizada, bacon crocante e anéis de cebola, prato e maionene da casa</p>
+                    <div class="cardPriceDelete">
+                        <p class="cardPrice">4200 KZ</p>
+                        <button class="btnItem"
+                        data-name="Cheese Burger BBQ"
+                        data-price="4200">
+                            <img src="assets/cart.png" class="cartIcon">
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="assets/hamb-4.png" class="cardImage">
+                <div class="cardInformation">
+                    <h3>Burger Kuito Picante</h3>
+                    <p class="cardDescrition">Carne temperada com piri-piri, queijo pepper jack, jalapeños fatiados e maionese de piri-piri, prato e maionene da casa</p>
+                    <div class="cardPriceDelete">
+                        <p class="cardPrice">4000 KZ</p>
+                        <button class="btnItem"
+                        data-name="Burger Kuito Picante"
+                        data-price="4000">
+                            <img src="assets/cart.png" class="cartIcon">
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="assets/hamb-5.png" class="cardImage">
+                <div class="cardInformation">
+                    <h3>Burger Mussulo Supreme</h3>
+                    <p class="cardDescrition">Dois discos de carne, queijo cheddar, molho especial, picles, cebola roxa e bacon.</p>
+                    <div class="cardPriceDelete">
+                        <p class="cardPrice">5500 KZ</p>
+                        <button class="btnItem"
+                        data-name="Burger Mussulo Supreme"
+                        data-price="5500">
+                            <img src="assets/cart.png" class="cartIcon">
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="assets/hamb-6.png" class="cardImage">
+                <div class="cardInformation">
+                    <h3>Cheese Burger Huíla Ranch</h3>
+                    <p class="cardDescrition">Hambúrguer de frango grelhado ou empanado, com molho ranch, alface, tomate e cebola crocante, prato e maionene da casa</p>
+                    <div class="cardPriceDelete">
+                        <p class="cardPrice">3800 KZ</p>
+                        <button class="btnItem"
+                        data-name="Cheese Burger Huíla Ranch"
+                        data-price="3800">
+                            <img src="assets/cart.png" class="cartIcon">
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="assets/hamb-8.png" class="cardImage">
+                <div class="cardInformation">
+                    <h3>Burger Vegetal Kalandula</h3>
+                    <p class="cardDescrition">Hambúrguer de grão-de-bico e feijão preto, com abacate, rúcula, tomate seco e maionese de ervas, prato e maionene da casa</p>
+                    <div class="cardPriceDelete">
+                        <p class="cardPrice">4.300 KZ</p>
+                        <button class="btnItem"
+                        data-name="Burger Vegetal Kalandula"
+                        data-price="4300">
+                            <img src="assets/cart.png" class="cartIcon">
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="assets/hamb-7.png" class="cardImage">
+                <div class="cardInformation">
+                    <h3>Cheese Burger Premium Luanda Duplo</h3>
+                    <p class="cardDescrition">Pão de beterraba, carne angus 200g, queijo gorgonzola, cogumelos salteados, rúcula e molho de vinho tinto.</p>
+                    <div class="cardPriceDelete">
+                        <p class="cardPrice">6.800 KZ</p>
+                        <button class="btnItem"
+                        data-name="Cheese Burger Premium Luanda Duplo"
+                        data-price="6800">
+                            <img src="assets/cart.png" class="cartIcon">
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+        <h2>Bebidas</h2>
+        <div class="produtos">
+            <div class="card">
+                <img src="assets/refri-1.png" class="cardImage">
+                <div class="cardInformation">
+                    <h3>Coca cola Lata</h3>
+                    <div class="cardPriceDelete">
+                        <p class="cardPrice">500 KZ</p>
+                        <button 
+                        class="btnItem"
+                        data-name="Coca Cola Lata"
+                        data-price="400">
+                            <img src="assets/cart.png" class="cartIcon">
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="card">
+                <img src="assets/refri-2.png" class="cardImage">
+                <div class="cardInformation">
+                    <h3>Guaraná Lata</h3>
+                    <div class="cardPriceDelete">
+                        <p class="cardPrice">400 KZ</p>
+                        <button 
+                        class="btnItem"
+                        data-name="Guaraná Lata"
+                        data-price="400">
+                            <img src="assets/cart.png" class="cartIcon">
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <div id="desapeer">
+        <div id="modal">
+            <h4>Meu Carrinho</h4>
+            <div id="cardItems"></div>
+
+            <p style="font-weight: bolder; margin-bottom: 10px;">Total: <span id="total">0.00</span></p>
+            <label for="Adress" style="font-weight: bolder;">Endereço de entrega:</label>
+            <input type="text" placeholder="Digite o seu endereço completo..."
+            id="adress" style="width: 100%; border-radius: 5px; padding: 5px;">
+            <p style="color: rgba(255, 0, 0, 0.849); text-align: center; display: none;" id="alerta">Digite o seu endereço</p>
+            <div style="margin-top: 10px; justify-content: space-between; display: flex;">
+                <button style="background: transparent;background-color: red; padding: 5px" id="closeBtn">Fechar</button>
+                <button style="padding: 5px; background-color: green;" id="finalizarPedido">Finalizar pedido</button>
+            </div>
+        </div>
+    </div>
+    <footer id="footer">
+        <button id="btnFooter">
+            (<p id="contador">0</p>)
+            Ver o meu carrinho
+            <img src="assets/cartQuantidade.png" style="width: 25px;">
+        </button>
+    </footer>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    <script src="script/script.js"></script>
+</body>
+</html>
